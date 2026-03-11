@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Bella Alves</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">Bella Alves</div>
+
+      <ul>
+        <li onclick="show('inicio')">Início</li>
+
+        <li onclick="show('sobre')">Sobre Mim</li>
+
+        <li onclick="show('historia')">Minha História</li>
+
+        <li onclick="show('comentarios')">Comentários</li>
+      </ul>
+    </nav>
+
+    <section id="inicio" class="secao">
+      <h1>Você não é o caos</h1>
+
+      <p>É apenas o reflexo da maldade que te fizeram.</p>
+
+      <div class="foto">
+        <img src="copia.jpg" />
+      </div>
+
+      <p>
+        Quando tudo parecer perdido, lembre-se:<br />
+        Você pode ser o que quiser.<br />
+        Crie uma nova história.
+      </p>
+    </section>
+
+    <section id="sobre" class="secao">
+      <h2>Uma mente ocupada não tem espaço para dor</h2>
+
+      <p>Transforme sofrimento em força e aprendizado.</p>
+    </section>
+
+    <section id="historia" class="secao">
+      <h2>Mensagem</h2>
+
+      <p>
+        Feliz aquele que em meio a tanto sofrimento, ainda busca formas de
+        contribuir para a sociedade.
+      </p>
+    </section>
+
+    <section id="comentarios" class="secao">
+      <h2>Comentários</h2>
+
+      <input id="nome" placeholder="Seu nome" />
+
+      <textarea id="mensagem" placeholder="Escreva seu comentário"></textarea>
+
+      <button onclick="enviar()">Enviar</button>
+
+      <div id="listaComentarios"></div>
+    </section>
+
+    <footer>
+      <div class="seguidores">Seguidores: <span id="contador">0</span></div>
+
+      <div class="redes">
+        <a href="#">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-tiktok"></i>
+        </a>
+
+        <a href="https://wa.me/5521999577031">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
